@@ -1,0 +1,13 @@
+question,placement,type,path,description
+RQ1,main,table,main/RQ1_table_skill.csv,"Next-day high-flow forecast skill, calibration summary and alert metrics at seen gauges."
+RQ1,supplement,table,supplement/RQ1_table_secondary_verification.csv,Seen-gauge forecast skill under the stricter threshold and longer horizon.
+RQ1,main,figure,main/RQ1_figure_skill.pdf,Forecast skill by model with paired additive EBM versus XGBoost contrast and 95% interval.
+RQ1,supplement,figure,supplement/RQ1_figure_calibration.pdf,Probability reliability diagram for seen gauges under intact observations.
+RQ2,main,table,main/RQ2_table_catchment_types.csv,"Transfer and outage losses by prespecified catchment attribute bands, with paired 95% intervals."
+RQ2,supplement,table,supplement/RQ2_table_catchment_metrics.csv,"Per-gauge transfer contrasts, outage contrasts and catchment properties across all enabled cases."
+RQ2,main,figure,main/RQ2_figure_regional_transfer.pdf,British catchment distribution of intact transfer loss and extra primary outage loss.
+RQ2,supplement,figure,supplement/RQ2_figure_transfer_subgroups.pdf,Matched transfer loss by catchment attribute bands and crossed-bootstrap intervals.
+RQ3,main,table,main/RQ3_table_paired_outage_effects.csv,"Paired outage, fallback and additional transfer penalty contrasts on the Brier skill scale."
+RQ3,supplement,table,supplement/RQ3_table_alerts_and_sensitivities.csv,"Calibration summary and alert outcomes by condition, rising-flow stratum, case, and strategy."
+RQ3,main,figure,main/RQ3_figure_gauge_outage.pdf,Paired loss of skill by outage length and onset detection under the primary outage.
+RQ3,supplement,figure,supplement/RQ3_figure_cases_and_explanations.pdf,Forecast trajectories under ongoing outage scenarios and paired EBM attribution changes on sampled onsets.

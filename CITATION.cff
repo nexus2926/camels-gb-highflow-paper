@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the version-specific Zenodo record once the software release is archived."
+title: "CAMELS-GB high-flow forecasting under gauge outages and catchment transfer"
+type: software
+authors:
+  - family-names: Salian
+    given-names: Abhishek Nagesh
+version: 1.1.0
+keywords:
+  - high-flow forecasting
+  - CAMELS-GB
+  - gauge outages
+  - geographic transfer
+  - hydrology

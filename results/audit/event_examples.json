@@ -1,0 +1,14 @@
+[
+  {
+    "gauge_id": 2001,
+    "target_onset": "2015-12-04",
+    "fallback_alert": 1,
+    "intact_alert": 1
+  },
+  {
+    "gauge_id": 2001,
+    "target_onset": "2017-12-31",
+    "fallback_alert": 0,
+    "intact_alert": 1
+  }
+]

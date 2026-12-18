@@ -1,0 +1,6392 @@
+[
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07782910019159317,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04299158924003688,
+    "tuning_grid_brier": [
+      0.04299158924003688
+    ],
+    "seed": 2829147981,
+    "alert_threshold": 0.08011121613070493,
+    "calibration_intercept": -0.48451523395230917,
+    "calibration_slope": 0.8580848886093204,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.66
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04155611139964344,
+    "tuning_grid_brier": [
+      0.04155859734526932,
+      0.04155611139964344
+    ],
+    "seed": 4182152778,
+    "alert_threshold": 0.07419700145723424,
+    "calibration_intercept": -0.35628773159502763,
+    "calibration_slope": 0.8702341482340612,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.03
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.041061302923373746,
+    "tuning_grid_brier": [
+      0.041061653723258075,
+      0.041061302923373746
+    ],
+    "seed": 423209886,
+    "alert_threshold": 0.08370556626771207,
+    "calibration_intercept": -0.3056513989745602,
+    "calibration_slope": 0.8817510912984833,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.55
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.041290459157693776,
+    "tuning_grid_brier": [
+      0.04132632446434063,
+      0.041290459157693776
+    ],
+    "seed": 3363380159,
+    "alert_threshold": 0.08627590948123257,
+    "calibration_intercept": -0.3971969737261591,
+    "calibration_slope": 0.8405261574320365,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 259.56
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04055743457317015,
+    "tuning_grid_brier": [
+      0.04055743457317015,
+      0.04056364498248159
+    ],
+    "seed": 158115450,
+    "alert_threshold": 0.07345344785047132,
+    "calibration_intercept": -0.3446081453840539,
+    "calibration_slope": 0.8537294354045855,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 308.32
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.039792414319245316,
+    "tuning_grid_brier": [
+      0.039792414319245316,
+      0.04006525756562695
+    ],
+    "seed": 532212200,
+    "alert_threshold": 0.0754052604534508,
+    "calibration_intercept": -0.28221700639111724,
+    "calibration_slope": 0.8740816305100612,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 20.07
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04227966584706888,
+    "tuning_grid_brier": [
+      0.042305710504262184,
+      0.04227966584706888
+    ],
+    "seed": 3165276393,
+    "alert_threshold": 0.08845129030836063,
+    "calibration_intercept": -0.5112455198653862,
+    "calibration_slope": 0.7877147081360418,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 297.56
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.044774821968319375,
+    "tuning_grid_brier": [
+      0.04481941069780147,
+      0.044774821968319375
+    ],
+    "seed": 49428559,
+    "alert_threshold": 0.0912624139476001,
+    "calibration_intercept": -0.6264225210106376,
+    "calibration_slope": 0.7845248754686153,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 187.22
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.08111432939767838,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04232935246355788,
+    "tuning_grid_brier": [
+      0.04232935246355788
+    ],
+    "seed": 2829147981,
+    "alert_threshold": 0.07231847153919792,
+    "calibration_intercept": -0.4585675655849476,
+    "calibration_slope": 0.8611893415754582,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.67
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.041031405482002396,
+    "tuning_grid_brier": [
+      0.041034152226208646,
+      0.041031405482002396
+    ],
+    "seed": 4182152778,
+    "alert_threshold": 0.08132863353290773,
+    "calibration_intercept": -0.32009470056794115,
+    "calibration_slope": 0.8804360430371925,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.42
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04065830090723852,
+    "tuning_grid_brier": [
+      0.04065830090723852,
+      0.04066024134376298
+    ],
+    "seed": 761773492,
+    "alert_threshold": 0.07198546410246658,
+    "calibration_intercept": -0.28480826124503106,
+    "calibration_slope": 0.8875836602885764,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 26.34
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04104093577391488,
+    "tuning_grid_brier": [
+      0.04104093577391488,
+      0.04110730282095408
+    ],
+    "seed": 3658169818,
+    "alert_threshold": 0.07469019800003926,
+    "calibration_intercept": -0.3406804361262439,
+    "calibration_slope": 0.8562452424206548,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 285.07
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.040368327938649334,
+    "tuning_grid_brier": [
+      0.040368327938649334,
+      0.04044704827414322
+    ],
+    "seed": 158115450,
+    "alert_threshold": 0.08476644299808282,
+    "calibration_intercept": -0.339387718605178,
+    "calibration_slope": 0.8559534632649145,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 337.54
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.03973447011071165,
+    "tuning_grid_brier": [
+      0.03973447011071165,
+      0.039762113769085054
+    ],
+    "seed": 532212200,
+    "alert_threshold": 0.08977021682578987,
+    "calibration_intercept": -0.2269657055891072,
+    "calibration_slope": 0.8918189816524702,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 17.82
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.041977922941789064,
+    "tuning_grid_brier": [
+      0.041977922941789064,
+      0.04203721153705922
+    ],
+    "seed": 3886186285,
+    "alert_threshold": 0.07935507361765581,
+    "calibration_intercept": -0.43024781796428846,
+    "calibration_slope": 0.8191039859658688,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 309.77
+  },
+  {
+    "case": "q95_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04384129364019261,
+    "tuning_grid_brier": [
+      0.043856942059569734,
+      0.04384129364019261
+    ],
+    "seed": 49428559,
+    "alert_threshold": 0.08957724000690778,
+    "calibration_intercept": -0.640985400809655,
+    "calibration_slope": 0.7670776079607842,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 176.46
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07830258458852768,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04368405343612426,
+    "tuning_grid_brier": [
+      0.04368405343612426
+    ],
+    "seed": 1236443081,
+    "alert_threshold": 0.06713131403650748,
+    "calibration_intercept": -0.4611876997610455,
+    "calibration_slope": 0.862122155699652,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.74
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04243926499757486,
+    "tuning_grid_brier": [
+      0.042441587629039025,
+      0.04243926499757486
+    ],
+    "seed": 2685903011,
+    "alert_threshold": 0.09890146644378213,
+    "calibration_intercept": -0.32002048977701875,
+    "calibration_slope": 0.8794634501042525,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.11
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04202776862714948,
+    "tuning_grid_brier": [
+      0.04202776862714948,
+      0.042031546660288445
+    ],
+    "seed": 3669076341,
+    "alert_threshold": 0.07653237634029057,
+    "calibration_intercept": -0.24808443243638578,
+    "calibration_slope": 0.8986068411999163,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.98
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04232613267299119,
+    "tuning_grid_brier": [
+      0.04232613267299119,
+      0.04235971229479928
+    ],
+    "seed": 1509998756,
+    "alert_threshold": 0.08030416002254911,
+    "calibration_intercept": -0.3289728458088297,
+    "calibration_slope": 0.8598602264331612,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 260.37
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04169773187065609,
+    "tuning_grid_brier": [
+      0.04169773187065609,
+      0.04171664428629191
+    ],
+    "seed": 4192304004,
+    "alert_threshold": 0.0795343633896217,
+    "calibration_intercept": -0.3253110208901721,
+    "calibration_slope": 0.8570002853430257,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 305.26
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04084222117154904,
+    "tuning_grid_brier": [
+      0.04084222117154904,
+      0.04100426715805987
+    ],
+    "seed": 2803877638,
+    "alert_threshold": 0.0958547324884834,
+    "calibration_intercept": -0.22686451225651436,
+    "calibration_slope": 0.8898496023554651,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 14.21
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.043498258546053055,
+    "tuning_grid_brier": [
+      0.04351150324621647,
+      0.043498258546053055
+    ],
+    "seed": 2549421492,
+    "alert_threshold": 0.10247447030475404,
+    "calibration_intercept": -0.45576761457135545,
+    "calibration_slope": 0.8057793240515261,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 303.36
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04586232184634076,
+    "tuning_grid_brier": [
+      0.04586306265585251,
+      0.04586232184634076
+    ],
+    "seed": 1412018424,
+    "alert_threshold": 0.0889536619508957,
+    "calibration_intercept": -0.601059428804505,
+    "calibration_slope": 0.7857799563957345,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 178.95
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.08151465654373169,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04211495503279591,
+    "tuning_grid_brier": [
+      0.04211495503279591
+    ],
+    "seed": 1236443081,
+    "alert_threshold": 0.06621850592682042,
+    "calibration_intercept": -0.498816262823849,
+    "calibration_slope": 0.847396018602815,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.77
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04051030845745339,
+    "tuning_grid_brier": [
+      0.04051247746072065,
+      0.04051030845745339
+    ],
+    "seed": 2685903011,
+    "alert_threshold": 0.08031311438509454,
+    "calibration_intercept": -0.3675546804250015,
+    "calibration_slope": 0.8609438996303269,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.38
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04017558366316071,
+    "tuning_grid_brier": [
+      0.04017558366316071,
+      0.040178424637862184
+    ],
+    "seed": 3669076341,
+    "alert_threshold": 0.07192880153984456,
+    "calibration_intercept": -0.3092090051662958,
+    "calibration_slope": 0.8781355191983801,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.98
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.040323792643457514,
+    "tuning_grid_brier": [
+      0.040323792643457514,
+      0.04032386371568022
+    ],
+    "seed": 1509998756,
+    "alert_threshold": 0.07127340478721983,
+    "calibration_intercept": -0.34610908071176444,
+    "calibration_slope": 0.8556474632055223,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 261.85
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.03967171653597225,
+    "tuning_grid_brier": [
+      0.03968077272716655,
+      0.03967171653597225
+    ],
+    "seed": 837836643,
+    "alert_threshold": 0.0792322147681057,
+    "calibration_intercept": -0.3627738081484476,
+    "calibration_slope": 0.8462444580665521,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 312.02
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.038777946120173,
+    "tuning_grid_brier": [
+      0.038777946120173,
+      0.038992950359310656
+    ],
+    "seed": 2803877638,
+    "alert_threshold": 0.08056145534559339,
+    "calibration_intercept": -0.2573928550927533,
+    "calibration_slope": 0.8802933572117869,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 14.27
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04153947394563053,
+    "tuning_grid_brier": [
+      0.04154364333781851,
+      0.04153947394563053
+    ],
+    "seed": 2549421492,
+    "alert_threshold": 0.08625054501068134,
+    "calibration_intercept": -0.5086964402930144,
+    "calibration_slope": 0.7882115981105199,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 298.34
+  },
+  {
+    "case": "q95_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.043633978277764496,
+    "tuning_grid_brier": [
+      0.043633978277764496,
+      0.043679166987108164
+    ],
+    "seed": 1479054213,
+    "alert_threshold": 0.0909314238445083,
+    "calibration_intercept": -0.5584191522058088,
+    "calibration_slope": 0.8125644514578879,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 178.08
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07749637961387634,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.043146035787102646,
+    "tuning_grid_brier": [
+      0.043146035787102646
+    ],
+    "seed": 1006040662,
+    "alert_threshold": 0.06553006822435975,
+    "calibration_intercept": -0.49563049759027894,
+    "calibration_slope": 0.8476192648677323,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.62
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.041609720837061014,
+    "tuning_grid_brier": [
+      0.041612035029673304,
+      0.041609720837061014
+    ],
+    "seed": 3396315550,
+    "alert_threshold": 0.09840733376091661,
+    "calibration_intercept": -0.3477741332419648,
+    "calibration_slope": 0.8665303313494286,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.5
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04124043698045449,
+    "tuning_grid_brier": [
+      0.04124364827886472,
+      0.04124043698045449
+    ],
+    "seed": 3866588752,
+    "alert_threshold": 0.08528529566094162,
+    "calibration_intercept": -0.30952310245371883,
+    "calibration_slope": 0.8759349538526143,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.24
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.041559888484690874,
+    "tuning_grid_brier": [
+      0.041559888484690874,
+      0.04158013379622329
+    ],
+    "seed": 1829682809,
+    "alert_threshold": 0.07314748590175266,
+    "calibration_intercept": -0.37148235363108784,
+    "calibration_slope": 0.8401465985660714,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 264.63
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04098038239349332,
+    "tuning_grid_brier": [
+      0.04098038239349332,
+      0.0410012116477504
+    ],
+    "seed": 1622035250,
+    "alert_threshold": 0.09005694010486921,
+    "calibration_intercept": -0.3800037352590695,
+    "calibration_slope": 0.8326654422776988,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 336.24
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.040007541969052755,
+    "tuning_grid_brier": [
+      0.040007541969052755,
+      0.04021627078945778
+    ],
+    "seed": 2710582914,
+    "alert_threshold": 0.08941057964682657,
+    "calibration_intercept": -0.2693291755595233,
+    "calibration_slope": 0.8729155123707085,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 14.23
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04264297825894947,
+    "tuning_grid_brier": [
+      0.04264297825894947,
+      0.04270648676723911
+    ],
+    "seed": 2940108285,
+    "alert_threshold": 0.07713075763195434,
+    "calibration_intercept": -0.4884384190497605,
+    "calibration_slope": 0.791478484729609,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 296.07
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.044875992264296824,
+    "tuning_grid_brier": [
+      0.044875992264296824,
+      0.04487718576581565
+    ],
+    "seed": 1783620898,
+    "alert_threshold": 0.08971373879616781,
+    "calibration_intercept": -0.6329033917443578,
+    "calibration_slope": 0.7817267547282944,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 186.55
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.07830258458852768,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.042533297302654254,
+    "tuning_grid_brier": [
+      0.042533297302654254
+    ],
+    "seed": 1006040662,
+    "alert_threshold": 0.057764733556837713,
+    "calibration_intercept": -0.5162350482513812,
+    "calibration_slope": 0.8520135160799476,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.55
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.041171795091987734,
+    "tuning_grid_brier": [
+      0.0411743966401908,
+      0.041171795091987734
+    ],
+    "seed": 3396315550,
+    "alert_threshold": 0.07691934161719793,
+    "calibration_intercept": -0.37028635010279476,
+    "calibration_slope": 0.8672787734250479,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.81
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04069520449651066,
+    "tuning_grid_brier": [
+      0.04069520449651066,
+      0.040698541580875464
+    ],
+    "seed": 3656948990,
+    "alert_threshold": 0.07647328861492547,
+    "calibration_intercept": -0.2856783944090516,
+    "calibration_slope": 0.8936276550742471,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 24.06
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.040890942648277306,
+    "tuning_grid_brier": [
+      0.040890942648277306,
+      0.04095759730383914
+    ],
+    "seed": 1829682809,
+    "alert_threshold": 0.06545071789745802,
+    "calibration_intercept": -0.3751385470471676,
+    "calibration_slope": 0.8490439190174237,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 274.7
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04034616687238848,
+    "tuning_grid_brier": [
+      0.04034616687238848,
+      0.040354152368627896
+    ],
+    "seed": 1622035250,
+    "alert_threshold": 0.07101879353590838,
+    "calibration_intercept": -0.35430567406131425,
+    "calibration_slope": 0.851675653205934,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 333.46
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.03954277687625014,
+    "tuning_grid_brier": [
+      0.03954277687625014,
+      0.039950653137564254
+    ],
+    "seed": 2710582914,
+    "alert_threshold": 0.08039132355873244,
+    "calibration_intercept": -0.24582184680671032,
+    "calibration_slope": 0.8881982987567951,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.35
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04239891559431759,
+    "tuning_grid_brier": [
+      0.04246145370433537,
+      0.04239891559431759
+    ],
+    "seed": 466926486,
+    "alert_threshold": 0.0857085314416851,
+    "calibration_intercept": -0.4968817976353084,
+    "calibration_slope": 0.7949794401489148,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 282.07
+  },
+  {
+    "case": "q95_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0443680238661047,
+    "tuning_grid_brier": [
+      0.0443680238661047,
+      0.04439455772151391
+    ],
+    "seed": 1783620898,
+    "alert_threshold": 0.07966674452119381,
+    "calibration_intercept": -0.6385056709782131,
+    "calibration_slope": 0.7901350100491834,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 165.85
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.0760885626077652,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04301269228545203,
+    "tuning_grid_brier": [
+      0.04301269228545203
+    ],
+    "seed": 2576692334,
+    "alert_threshold": 0.07224619910242501,
+    "calibration_intercept": -0.4407996809096383,
+    "calibration_slope": 0.8636569755356684,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.73
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04152124815802107,
+    "tuning_grid_brier": [
+      0.04152393758618304,
+      0.04152124815802107
+    ],
+    "seed": 2618767702,
+    "alert_threshold": 0.08376991908898813,
+    "calibration_intercept": -0.32186726645910074,
+    "calibration_slope": 0.8737842526797757,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.41
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04110418595806967,
+    "tuning_grid_brier": [
+      0.041104460954881204,
+      0.04110418595806967
+    ],
+    "seed": 3702936597,
+    "alert_threshold": 0.07472553767710925,
+    "calibration_intercept": -0.2945648761589142,
+    "calibration_slope": 0.8773542354225888,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.9
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04135837951095635,
+    "tuning_grid_brier": [
+      0.04135837951095635,
+      0.04136986722527398
+    ],
+    "seed": 2121819591,
+    "alert_threshold": 0.07273306177091787,
+    "calibration_intercept": -0.3644001155648667,
+    "calibration_slope": 0.8394447431410978,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 248.07
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04079272698763618,
+    "tuning_grid_brier": [
+      0.04079272698763618,
+      0.04083694699773701
+    ],
+    "seed": 768270197,
+    "alert_threshold": 0.079431678096768,
+    "calibration_intercept": -0.3771172925120154,
+    "calibration_slope": 0.8306264382946518,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 279.72
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04016274107848534,
+    "tuning_grid_brier": [
+      0.04016274107848534,
+      0.04032904710842951
+    ],
+    "seed": 583551307,
+    "alert_threshold": 0.0848219629331481,
+    "calibration_intercept": -0.2833835741471386,
+    "calibration_slope": 0.8635156297303391,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 12.88
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04245861694969992,
+    "tuning_grid_brier": [
+      0.04245861694969992,
+      0.042486614598598246
+    ],
+    "seed": 550953740,
+    "alert_threshold": 0.06891956258629549,
+    "calibration_intercept": -0.4839099658722437,
+    "calibration_slope": 0.7896173211804005,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 271.09
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04433561940605306,
+    "tuning_grid_brier": [
+      0.04441463674257011,
+      0.04433561940605306
+    ],
+    "seed": 4167605377,
+    "alert_threshold": 0.08447162357566358,
+    "calibration_intercept": -0.6284298877624147,
+    "calibration_slope": 0.7670164258615835,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 161.27
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.07966715097427368,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.042565496265324264,
+    "tuning_grid_brier": [
+      0.042565496265324264
+    ],
+    "seed": 2576692334,
+    "alert_threshold": 0.07128573572457714,
+    "calibration_intercept": -0.5436414027833393,
+    "calibration_slope": 0.8381769618037364,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.52
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04106000442957273,
+    "tuning_grid_brier": [
+      0.04106245957233709,
+      0.04106000442957273
+    ],
+    "seed": 2618767702,
+    "alert_threshold": 0.08569631282449836,
+    "calibration_intercept": -0.3880879065879229,
+    "calibration_slope": 0.8613287147834785,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.51
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04049696718777573,
+    "tuning_grid_brier": [
+      0.040498432655131214,
+      0.04049696718777573
+    ],
+    "seed": 3702936597,
+    "alert_threshold": 0.07584034432386666,
+    "calibration_intercept": -0.3312127211812394,
+    "calibration_slope": 0.8774607930662441,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.4
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.040738466483704563,
+    "tuning_grid_brier": [
+      0.04077846763096018,
+      0.040738466483704563
+    ],
+    "seed": 3844129052,
+    "alert_threshold": 0.07715152523755141,
+    "calibration_intercept": -0.3953478106314191,
+    "calibration_slope": 0.8421630415486739,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 241.56
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.039964488803770605,
+    "tuning_grid_brier": [
+      0.039964488803770605,
+      0.0400015412083801
+    ],
+    "seed": 768270197,
+    "alert_threshold": 0.0758321575048526,
+    "calibration_intercept": -0.392496691592705,
+    "calibration_slope": 0.8344774414747296,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 307.99
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.03930458337652098,
+    "tuning_grid_brier": [
+      0.03930458337652098,
+      0.039484057657961105
+    ],
+    "seed": 583551307,
+    "alert_threshold": 0.07693077142028856,
+    "calibration_intercept": -0.25163142544480993,
+    "calibration_slope": 0.8881694133698197,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.47
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.041811005134055376,
+    "tuning_grid_brier": [
+      0.041811005134055376,
+      0.04190440808455765
+    ],
+    "seed": 550953740,
+    "alert_threshold": 0.07954771387398511,
+    "calibration_intercept": -0.5001857372908388,
+    "calibration_slope": 0.791937349252124,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 288.24
+  },
+  {
+    "case": "q95_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.044319315575748496,
+    "tuning_grid_brier": [
+      0.04434379858223197,
+      0.044319315575748496
+    ],
+    "seed": 4167605377,
+    "alert_threshold": 0.08701185027145766,
+    "calibration_intercept": -0.6196587937868778,
+    "calibration_slope": 0.7927510510811054,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 169.93
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07821997255086899,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04284885978775187,
+    "tuning_grid_brier": [
+      0.04284885978775187
+    ],
+    "seed": 96876546,
+    "alert_threshold": 0.06648754061863008,
+    "calibration_intercept": -0.569634615794338,
+    "calibration_slope": 0.8284337400415277,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.76
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04132061856873085,
+    "tuning_grid_brier": [
+      0.041324200107838174,
+      0.04132061856873085
+    ],
+    "seed": 2457672001,
+    "alert_threshold": 0.07974281167284211,
+    "calibration_intercept": -0.3881433412959231,
+    "calibration_slope": 0.862194910617609,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.9
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04092038543684014,
+    "tuning_grid_brier": [
+      0.04092038543684014,
+      0.040921064472629984
+    ],
+    "seed": 2731467196,
+    "alert_threshold": 0.06575332112530469,
+    "calibration_intercept": -0.3446869495728913,
+    "calibration_slope": 0.8679453550655835,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.06
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.041115412171404186,
+    "tuning_grid_brier": [
+      0.041115412171404186,
+      0.041164220692671324
+    ],
+    "seed": 1733245043,
+    "alert_threshold": 0.0802929662600161,
+    "calibration_intercept": -0.3872002839573232,
+    "calibration_slope": 0.8434081897933533,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 249.09
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0406385556744891,
+    "tuning_grid_brier": [
+      0.0406385556744891,
+      0.04072899073919816
+    ],
+    "seed": 2899865680,
+    "alert_threshold": 0.0858180581732549,
+    "calibration_intercept": -0.39098366631464526,
+    "calibration_slope": 0.8384239850443105,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 294.48
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.03971932563892399,
+    "tuning_grid_brier": [
+      0.03971932563892399,
+      0.04010506960690239
+    ],
+    "seed": 3136596876,
+    "alert_threshold": 0.07835801297223,
+    "calibration_intercept": -0.3310529141791686,
+    "calibration_slope": 0.8614242598462496,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.4
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0420140712217969,
+    "tuning_grid_brier": [
+      0.0420140712217969,
+      0.04211548172861394
+    ],
+    "seed": 4104321380,
+    "alert_threshold": 0.0822434002048926,
+    "calibration_intercept": -0.46824250590507993,
+    "calibration_slope": 0.806644112037085,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 282.16
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04403005591936887,
+    "tuning_grid_brier": [
+      0.04403005591936887,
+      0.0440324758896255
+    ],
+    "seed": 2618429358,
+    "alert_threshold": 0.09023799892017839,
+    "calibration_intercept": -0.6375852309079059,
+    "calibration_slope": 0.7785430645408004,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 164.91
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.08051660656929016,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.0446947227768732,
+    "tuning_grid_brier": [
+      0.0446947227768732
+    ],
+    "seed": 96876546,
+    "alert_threshold": 0.055883814255836044,
+    "calibration_intercept": -0.3879192395520966,
+    "calibration_slope": 0.8750556266923325,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.73
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.043434026064377594,
+    "tuning_grid_brier": [
+      0.04343632665586867,
+      0.043434026064377594
+    ],
+    "seed": 2457672001,
+    "alert_threshold": 0.0868565756834435,
+    "calibration_intercept": -0.25775419757285445,
+    "calibration_slope": 0.8946336789966153,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.29
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04320307959409666,
+    "tuning_grid_brier": [
+      0.043203426434863385,
+      0.04320307959409666
+    ],
+    "seed": 1785781898,
+    "alert_threshold": 0.07733401412906125,
+    "calibration_intercept": -0.23305544655865607,
+    "calibration_slope": 0.8975792230805256,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.09
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0434824258803494,
+    "tuning_grid_brier": [
+      0.0434824258803494,
+      0.043495015752814836
+    ],
+    "seed": 1733245043,
+    "alert_threshold": 0.08227942086385542,
+    "calibration_intercept": -0.3037406446661615,
+    "calibration_slope": 0.8632484264658574,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 249.61
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04261557954644013,
+    "tuning_grid_brier": [
+      0.04261557954644013,
+      0.042900023322821515
+    ],
+    "seed": 2899865680,
+    "alert_threshold": 0.07859106507872428,
+    "calibration_intercept": -0.3032837304507619,
+    "calibration_slope": 0.8600897561912113,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 287.9
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.042168267645019554,
+    "tuning_grid_brier": [
+      0.042168267645019554,
+      0.04251290321307052
+    ],
+    "seed": 3136596876,
+    "alert_threshold": 0.0903915004245001,
+    "calibration_intercept": -0.23223553403650762,
+    "calibration_slope": 0.8853244626501434,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.24
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.044511686977109464,
+    "tuning_grid_brier": [
+      0.044511686977109464,
+      0.04454122744374166
+    ],
+    "seed": 4104321380,
+    "alert_threshold": 0.08377834530949775,
+    "calibration_intercept": -0.42802407608556176,
+    "calibration_slope": 0.8112926871381068,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 285.37
+  },
+  {
+    "case": "q95_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04666939885011815,
+    "tuning_grid_brier": [
+      0.046686689905536344,
+      0.04666939885011815
+    ],
+    "seed": 1470296713,
+    "alert_threshold": 0.08802712267475828,
+    "calibration_intercept": -0.5272619428270622,
+    "calibration_slope": 0.7942296514897845,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 164.3
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.03515695035457611,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.019742657407654865,
+    "tuning_grid_brier": [
+      0.019742657407654865
+    ],
+    "seed": 2710113522,
+    "alert_threshold": 0.045233970945503056,
+    "calibration_intercept": -0.9453776032595824,
+    "calibration_slope": 0.7648137792496535,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.63
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.018849093618887595,
+    "tuning_grid_brier": [
+      0.018850829678071553,
+      0.018849093618887595
+    ],
+    "seed": 1040466093,
+    "alert_threshold": 0.06402626542119906,
+    "calibration_intercept": -0.697594695559116,
+    "calibration_slope": 0.7976833238317241,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.86
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.01860472683933953,
+    "tuning_grid_brier": [
+      0.01861864975925389,
+      0.01860472683933953
+    ],
+    "seed": 134171016,
+    "alert_threshold": 0.06791176050160268,
+    "calibration_intercept": -0.5222033770374954,
+    "calibration_slope": 0.8339021956551441,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 20.27
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018800112740491835,
+    "tuning_grid_brier": [
+      0.018903702970351145,
+      0.018800112740491835
+    ],
+    "seed": 852668240,
+    "alert_threshold": 0.05214783254668954,
+    "calibration_intercept": -0.6819459802924264,
+    "calibration_slope": 0.7799776763276157,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 247.05
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01851482987950231,
+    "tuning_grid_brier": [
+      0.018526267825759234,
+      0.01851482987950231
+    ],
+    "seed": 3352027053,
+    "alert_threshold": 0.05263486421866381,
+    "calibration_intercept": -0.6537540575807879,
+    "calibration_slope": 0.7834371259143882,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 272.81
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.01824910625535512,
+    "tuning_grid_brier": [
+      0.01824910625535512,
+      0.018402308688649057
+    ],
+    "seed": 481981254,
+    "alert_threshold": 0.060896579915867895,
+    "calibration_intercept": -0.5681655310677467,
+    "calibration_slope": 0.8069919276014733,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.96
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019046273734146652,
+    "tuning_grid_brier": [
+      0.0190760430978794,
+      0.019046273734146652
+    ],
+    "seed": 905079297,
+    "alert_threshold": 0.05800243395278008,
+    "calibration_intercept": -0.8628965549850963,
+    "calibration_slope": 0.7267072838872551,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 279.64
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.019829453833726123,
+    "tuning_grid_brier": [
+      0.019829453833726123,
+      0.019846832381232637
+    ],
+    "seed": 1783101552,
+    "alert_threshold": 0.048511658520344156,
+    "calibration_intercept": -1.20729344320201,
+    "calibration_slope": 0.6694887730675316,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 169.31
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.03545387461781502,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.01888723737106624,
+    "tuning_grid_brier": [
+      0.01888723737106624
+    ],
+    "seed": 2710113522,
+    "alert_threshold": 0.048435237233888234,
+    "calibration_intercept": -0.6839579990763891,
+    "calibration_slope": 0.8223386021882164,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.6
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.018154010529055475,
+    "tuning_grid_brier": [
+      0.018155150414488883,
+      0.018154010529055475
+    ],
+    "seed": 1040466093,
+    "alert_threshold": 0.05535999472444617,
+    "calibration_intercept": -0.4726967964817321,
+    "calibration_slope": 0.8478393576740209,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.04
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.018037599804545085,
+    "tuning_grid_brier": [
+      0.01805025468197578,
+      0.018037599804545085
+    ],
+    "seed": 134171016,
+    "alert_threshold": 0.06873767080145944,
+    "calibration_intercept": -0.40990862347291956,
+    "calibration_slope": 0.8528671832161382,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 25.1
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018253795716729436,
+    "tuning_grid_brier": [
+      0.018322165972126374,
+      0.018253795716729436
+    ],
+    "seed": 852668240,
+    "alert_threshold": 0.04593878589837946,
+    "calibration_intercept": -0.5687971150232563,
+    "calibration_slope": 0.7959477785443165,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 253.25
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.018359464191917148,
+    "tuning_grid_brier": [
+      0.018359464191917148,
+      0.0184653658743474
+    ],
+    "seed": 3187215929,
+    "alert_threshold": 0.06128924807941792,
+    "calibration_intercept": -0.8083535399748272,
+    "calibration_slope": 0.7180731035523471,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 365.32
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.017820550408751423,
+    "tuning_grid_brier": [
+      0.017820550408751423,
+      0.017988572030497724
+    ],
+    "seed": 481981254,
+    "alert_threshold": 0.06317709958179285,
+    "calibration_intercept": -0.43000667565167144,
+    "calibration_slope": 0.8330159420249051,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.3
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018538195780411822,
+    "tuning_grid_brier": [
+      0.0186078138983872,
+      0.018538195780411822
+    ],
+    "seed": 905079297,
+    "alert_threshold": 0.06270173659114271,
+    "calibration_intercept": -0.7401526565161641,
+    "calibration_slope": 0.747886951992407,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 265.95
+  },
+  {
+    "case": "q98_h1",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01916583196370851,
+    "tuning_grid_brier": [
+      0.019189968683628444,
+      0.01916583196370851
+    ],
+    "seed": 3578115390,
+    "alert_threshold": 0.05355250018359918,
+    "calibration_intercept": -1.13101903968615,
+    "calibration_slope": 0.6627672650401831,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 167.2
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.03765557333827019,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.020030142221129487,
+    "tuning_grid_brier": [
+      0.020030142221129487
+    ],
+    "seed": 2643365789,
+    "alert_threshold": 0.04394798629291816,
+    "calibration_intercept": -0.8865873900864649,
+    "calibration_slope": 0.7749101746837055,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.66
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.019139799820823554,
+    "tuning_grid_brier": [
+      0.01914161285454865,
+      0.019139799820823554
+    ],
+    "seed": 2971271345,
+    "alert_threshold": 0.05612430682360145,
+    "calibration_intercept": -0.6598673681125884,
+    "calibration_slope": 0.8020301495986747,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.93
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.019083672656582958,
+    "tuning_grid_brier": [
+      0.019083672656582958,
+      0.019105765380943905
+    ],
+    "seed": 2162019052,
+    "alert_threshold": 0.06358061117035935,
+    "calibration_intercept": -0.506783597319218,
+    "calibration_slope": 0.8384652584737422,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 20.17
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019236984432661208,
+    "tuning_grid_brier": [
+      0.0192660670083575,
+      0.019236984432661208
+    ],
+    "seed": 276124858,
+    "alert_threshold": 0.05935886814910463,
+    "calibration_intercept": -0.667958832878318,
+    "calibration_slope": 0.7813978079331797,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 255.25
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.01909266412029935,
+    "tuning_grid_brier": [
+      0.01909266412029935,
+      0.019318778253233627
+    ],
+    "seed": 835884168,
+    "alert_threshold": 0.048707334721990854,
+    "calibration_intercept": -0.8820023859616437,
+    "calibration_slope": 0.7105586825069469,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 366.84
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.01864500031818582,
+    "tuning_grid_brier": [
+      0.01864500031818582,
+      0.018769268231254962
+    ],
+    "seed": 3407896356,
+    "alert_threshold": 0.061751037684534014,
+    "calibration_intercept": -0.5982431311572262,
+    "calibration_slope": 0.7908791343555074,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.48
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019507448865346975,
+    "tuning_grid_brier": [
+      0.019535493344291582,
+      0.019507448865346975
+    ],
+    "seed": 766136510,
+    "alert_threshold": 0.061067435198060294,
+    "calibration_intercept": -0.8302484669382642,
+    "calibration_slope": 0.7333392496993485,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 274.77
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.02015112043199482,
+    "tuning_grid_brier": [
+      0.020178708649634624,
+      0.02015112043199482
+    ],
+    "seed": 3145611349,
+    "alert_threshold": 0.04595603893137688,
+    "calibration_intercept": -1.030433369536117,
+    "calibration_slope": 0.7147425436850405,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 175.28
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.03693198412656784,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.019134633195814266,
+    "tuning_grid_brier": [
+      0.019134633195814266
+    ],
+    "seed": 2643365789,
+    "alert_threshold": 0.044975338760556975,
+    "calibration_intercept": -0.8432311231919711,
+    "calibration_slope": 0.7845392523134883,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.62
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.018108442255736983,
+    "tuning_grid_brier": [
+      0.01811193974734457,
+      0.018108442255736983
+    ],
+    "seed": 2971271345,
+    "alert_threshold": 0.054932729434534054,
+    "calibration_intercept": -0.5785967648321888,
+    "calibration_slope": 0.8213637249099678,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.07
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.01779281291275562,
+    "tuning_grid_brier": [
+      0.017800069545446655,
+      0.01779281291275562
+    ],
+    "seed": 1955913585,
+    "alert_threshold": 0.05794562484355395,
+    "calibration_intercept": -0.43013423753262675,
+    "calibration_slope": 0.8607835365823967,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 20.48
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018027581609798695,
+    "tuning_grid_brier": [
+      0.01804158030366454,
+      0.018027581609798695
+    ],
+    "seed": 276124858,
+    "alert_threshold": 0.0541259222341819,
+    "calibration_intercept": -0.5719384239830806,
+    "calibration_slope": 0.8092840320786882,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 259.72
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0177875560522262,
+    "tuning_grid_brier": [
+      0.0177875560522262,
+      0.018163722227243967
+    ],
+    "seed": 835884168,
+    "alert_threshold": 0.06185105814368284,
+    "calibration_intercept": -0.5755768340479952,
+    "calibration_slope": 0.8072292498180701,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 318.84
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.017552844459864183,
+    "tuning_grid_brier": [
+      0.017552844459864183,
+      0.01763760814674622
+    ],
+    "seed": 3407896356,
+    "alert_threshold": 0.05428271215858082,
+    "calibration_intercept": -0.44178454861600086,
+    "calibration_slope": 0.8418801968262354,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.14
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.01829131793742496,
+    "tuning_grid_brier": [
+      0.01829131793742496,
+      0.018292353478047876
+    ],
+    "seed": 1822078400,
+    "alert_threshold": 0.05321842492493698,
+    "calibration_intercept": -0.741540762650681,
+    "calibration_slope": 0.7629953273678455,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 271.66
+  },
+  {
+    "case": "q98_h1",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.01889920435839918,
+    "tuning_grid_brier": [
+      0.01889920435839918,
+      0.018949503679771575
+    ],
+    "seed": 3906370820,
+    "alert_threshold": 0.05450002846409204,
+    "calibration_intercept": -1.0252345132433598,
+    "calibration_slope": 0.7195995189834589,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 166.66
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.03545387461781502,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.019851361970659207,
+    "tuning_grid_brier": [
+      0.019851361970659207
+    ],
+    "seed": 3259727045,
+    "alert_threshold": 0.04069243878866907,
+    "calibration_intercept": -0.714533373860409,
+    "calibration_slope": 0.8240506247535846,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.76
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.018949534942132494,
+    "tuning_grid_brier": [
+      0.018950437299853806,
+      0.018949534942132494
+    ],
+    "seed": 684929172,
+    "alert_threshold": 0.07167475559372036,
+    "calibration_intercept": -0.5420949883880661,
+    "calibration_slope": 0.8385803974430531,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.07
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.01872956404519129,
+    "tuning_grid_brier": [
+      0.01873928550705738,
+      0.01872956404519129
+    ],
+    "seed": 666342259,
+    "alert_threshold": 0.06601148378708317,
+    "calibration_intercept": -0.42157125843637333,
+    "calibration_slope": 0.862652831552642,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.73
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018927701765678172,
+    "tuning_grid_brier": [
+      0.018963332972954886,
+      0.018927701765678172
+    ],
+    "seed": 670109212,
+    "alert_threshold": 0.05530696823852901,
+    "calibration_intercept": -0.5930883809586838,
+    "calibration_slope": 0.8054779109946318,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 253.33
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.018784233809386357,
+    "tuning_grid_brier": [
+      0.018784233809386357,
+      0.019070067062370837
+    ],
+    "seed": 2002993628,
+    "alert_threshold": 0.06173697739232937,
+    "calibration_intercept": -0.6838281283129476,
+    "calibration_slope": 0.7711796473400887,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 332.31
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.01849995516967796,
+    "tuning_grid_brier": [
+      0.01849995516967796,
+      0.018754985204344144
+    ],
+    "seed": 2305472005,
+    "alert_threshold": 0.06576485500954617,
+    "calibration_intercept": -0.4482616034132957,
+    "calibration_slope": 0.8402202093270562,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.62
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019173109777207036,
+    "tuning_grid_brier": [
+      0.01919767538373687,
+      0.019173109777207036
+    ],
+    "seed": 2184572935,
+    "alert_threshold": 0.05513739174257766,
+    "calibration_intercept": -0.7879577214939437,
+    "calibration_slope": 0.7480286874449585,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 285.79
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01988351359482899,
+    "tuning_grid_brier": [
+      0.01988919454742686,
+      0.01988351359482899
+    ],
+    "seed": 573584473,
+    "alert_threshold": 0.04488667213027065,
+    "calibration_intercept": -1.0168828644733512,
+    "calibration_slope": 0.7229924214169455,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 169.96
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.03693198412656784,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.02042348235905671,
+    "tuning_grid_brier": [
+      0.02042348235905671
+    ],
+    "seed": 3259727045,
+    "alert_threshold": 0.046984100882504674,
+    "calibration_intercept": -0.7188058151641662,
+    "calibration_slope": 0.8304550483302071,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.81
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.01956060782596223,
+    "tuning_grid_brier": [
+      0.019562151537273774,
+      0.01956060782596223
+    ],
+    "seed": 684929172,
+    "alert_threshold": 0.06112608047511299,
+    "calibration_intercept": -0.4899081172617656,
+    "calibration_slope": 0.8547810021811896,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.87
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.019342161014998433,
+    "tuning_grid_brier": [
+      0.01934320976989323,
+      0.019342161014998433
+    ],
+    "seed": 666342259,
+    "alert_threshold": 0.06446526606246285,
+    "calibration_intercept": -0.4256232371987029,
+    "calibration_slope": 0.8680857984691169,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.84
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.019548886845572894,
+    "tuning_grid_brier": [
+      0.019548886845572894,
+      0.019555693585759374
+    ],
+    "seed": 4234103553,
+    "alert_threshold": 0.05095428419279758,
+    "calibration_intercept": -0.6071270979164887,
+    "calibration_slope": 0.8067507532886854,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 255.65
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019445067759900448,
+    "tuning_grid_brier": [
+      0.019445720816968534,
+      0.019445067759900448
+    ],
+    "seed": 3038514413,
+    "alert_threshold": 0.0621884267754158,
+    "calibration_intercept": -0.6266204987871882,
+    "calibration_slope": 0.7970574554908825,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 286.54
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.019201001106400547,
+    "tuning_grid_brier": [
+      0.019201001106400547,
+      0.019424485284440983
+    ],
+    "seed": 2305472005,
+    "alert_threshold": 0.059852593785114934,
+    "calibration_intercept": -0.4248853481218985,
+    "calibration_slope": 0.8486753735907828,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.69
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019754071245015742,
+    "tuning_grid_brier": [
+      0.019777426376512575,
+      0.019754071245015742
+    ],
+    "seed": 2184572935,
+    "alert_threshold": 0.057643672901053926,
+    "calibration_intercept": -0.8078797729935427,
+    "calibration_slope": 0.7481268674305709,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 282.95
+  },
+  {
+    "case": "q98_h1",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.02019510308039286,
+    "tuning_grid_brier": [
+      0.020211093111112584,
+      0.02019510308039286
+    ],
+    "seed": 573584473,
+    "alert_threshold": 0.05853743719198116,
+    "calibration_intercept": -1.0375118176923455,
+    "calibration_slope": 0.7201477806609812,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 169.32
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.036929890513420105,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.01961253577740367,
+    "tuning_grid_brier": [
+      0.01961253577740367
+    ],
+    "seed": 4256271365,
+    "alert_threshold": 0.037806480848556215,
+    "calibration_intercept": -0.7732872008987515,
+    "calibration_slope": 0.8125563138634754,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.71
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.018761175480069534,
+    "tuning_grid_brier": [
+      0.01876264634756828,
+      0.018761175480069534
+    ],
+    "seed": 2499594947,
+    "alert_threshold": 0.07524229386352284,
+    "calibration_intercept": -0.5786202044198586,
+    "calibration_slope": 0.8328227869048175,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.11
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.01857249265199593,
+    "tuning_grid_brier": [
+      0.01857627563254724,
+      0.01857249265199593
+    ],
+    "seed": 3635469241,
+    "alert_threshold": 0.05647673795926634,
+    "calibration_intercept": -0.45693414110080444,
+    "calibration_slope": 0.8624338500001799,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 24.13
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01872563515128546,
+    "tuning_grid_brier": [
+      0.01874409033384396,
+      0.01872563515128546
+    ],
+    "seed": 2878202091,
+    "alert_threshold": 0.04782208521694718,
+    "calibration_intercept": -0.6008524538411391,
+    "calibration_slope": 0.8126249493558397,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 261.56
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018535032352286433,
+    "tuning_grid_brier": [
+      0.0185951489787607,
+      0.018535032352286433
+    ],
+    "seed": 2893077938,
+    "alert_threshold": 0.04961010384352042,
+    "calibration_intercept": -0.6453292951075904,
+    "calibration_slope": 0.7909898163132956,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 323.16
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.01824938210630723,
+    "tuning_grid_brier": [
+      0.01824938210630723,
+      0.018358017663339082
+    ],
+    "seed": 572248279,
+    "alert_threshold": 0.05770383392404095,
+    "calibration_intercept": -0.4252992604807803,
+    "calibration_slope": 0.8571597885325325,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 14.06
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018948494806872343,
+    "tuning_grid_brier": [
+      0.018954244375748164,
+      0.018948494806872343
+    ],
+    "seed": 1864778328,
+    "alert_threshold": 0.05420262064052211,
+    "calibration_intercept": -0.7862964222238197,
+    "calibration_slope": 0.7553026633329766,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 275.73
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0194658204644683,
+    "tuning_grid_brier": [
+      0.0194658204644683,
+      0.019484112464033095
+    ],
+    "seed": 56867847,
+    "alert_threshold": 0.050309257475438976,
+    "calibration_intercept": -1.0521135349549953,
+    "calibration_slope": 0.709262677773485,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 175.02
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.03639525547623634,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.019924184611186103,
+    "tuning_grid_brier": [
+      0.019924184611186103
+    ],
+    "seed": 4256271365,
+    "alert_threshold": 0.04665192337522203,
+    "calibration_intercept": -0.8385366807272523,
+    "calibration_slope": 0.7939466170814526,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.75
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.01901291187864772,
+    "tuning_grid_brier": [
+      0.019014914035227874,
+      0.01901291187864772
+    ],
+    "seed": 2499594947,
+    "alert_threshold": 0.06973355756103283,
+    "calibration_intercept": -0.6227016684622831,
+    "calibration_slope": 0.8156822978147323,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.15
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.018740373999855783,
+    "tuning_grid_brier": [
+      0.018753778411821423,
+      0.018740373999855783
+    ],
+    "seed": 3635469241,
+    "alert_threshold": 0.05641255168088008,
+    "calibration_intercept": -0.47410875459305607,
+    "calibration_slope": 0.8506485728175772,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.73
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01899858028641579,
+    "tuning_grid_brier": [
+      0.019051903986346534,
+      0.01899858028641579
+    ],
+    "seed": 2878202091,
+    "alert_threshold": 0.06804052326937798,
+    "calibration_intercept": -0.6619930592983495,
+    "calibration_slope": 0.7841340804058766,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 262.48
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.018708860277632796,
+    "tuning_grid_brier": [
+      0.0187141394333546,
+      0.018708860277632796
+    ],
+    "seed": 2893077938,
+    "alert_threshold": 0.060390940509397355,
+    "calibration_intercept": -0.7530748631945251,
+    "calibration_slope": 0.7490358380768952,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 332.42
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.018493006877964898,
+    "tuning_grid_brier": [
+      0.018493006877964898,
+      0.01873376148498914
+    ],
+    "seed": 572248279,
+    "alert_threshold": 0.055485170116808195,
+    "calibration_intercept": -0.5194889159813142,
+    "calibration_slope": 0.8220557306048278,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.52
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019274195617237186,
+    "tuning_grid_brier": [
+      0.01929871793703526,
+      0.019274195617237186
+    ],
+    "seed": 1864778328,
+    "alert_threshold": 0.05728892567770196,
+    "calibration_intercept": -0.8269552408727081,
+    "calibration_slope": 0.7311528698519163,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 287.2
+  },
+  {
+    "case": "q98_h1",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019957107519541974,
+    "tuning_grid_brier": [
+      0.01996862881964449,
+      0.019957107519541974
+    ],
+    "seed": 2185773000,
+    "alert_threshold": 0.0501235567613394,
+    "calibration_intercept": -1.1326249629533696,
+    "calibration_slope": 0.693712553247452,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 166.16
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.03621247038245201,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.01981156622695763,
+    "tuning_grid_brier": [
+      0.01981156622695763
+    ],
+    "seed": 1464153689,
+    "alert_threshold": 0.04416078233943608,
+    "calibration_intercept": -0.8681658024918462,
+    "calibration_slope": 0.7831682299181241,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.69
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.01897874322653873,
+    "tuning_grid_brier": [
+      0.018981507665860833,
+      0.01897874322653873
+    ],
+    "seed": 2353871702,
+    "alert_threshold": 0.06452093715962827,
+    "calibration_intercept": -0.658330762269436,
+    "calibration_slope": 0.800301592403093,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.31
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.018797616355849298,
+    "tuning_grid_brier": [
+      0.018802416732817774,
+      0.018797616355849298
+    ],
+    "seed": 3843420194,
+    "alert_threshold": 0.05706976642563779,
+    "calibration_intercept": -0.5554188624121595,
+    "calibration_slope": 0.8201258447628839,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 23.01
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.01894349072980192,
+    "tuning_grid_brier": [
+      0.01904709934673076,
+      0.01894349072980192
+    ],
+    "seed": 1491700275,
+    "alert_threshold": 0.057926300253167196,
+    "calibration_intercept": -0.7136755919094034,
+    "calibration_slope": 0.7641485315989098,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 257.52
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.018730125296858448,
+    "tuning_grid_brier": [
+      0.018730125296858448,
+      0.018761743632732496
+    ],
+    "seed": 3046228020,
+    "alert_threshold": 0.06489949826997073,
+    "calibration_intercept": -0.7371948993498835,
+    "calibration_slope": 0.7538194244927454,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 320.67
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.018553134928898162,
+    "tuning_grid_brier": [
+      0.018553134928898162,
+      0.018665104017538774
+    ],
+    "seed": 2466272203,
+    "alert_threshold": 0.05830589090489149,
+    "calibration_intercept": -0.6129083626284537,
+    "calibration_slope": 0.7871642669603995,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.49
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.019233182433840545,
+    "tuning_grid_brier": [
+      0.01929323737211444,
+      0.019233182433840545
+    ],
+    "seed": 2440644552,
+    "alert_threshold": 0.057703379708956656,
+    "calibration_intercept": -0.912904009745874,
+    "calibration_slope": 0.7046999330379647,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 268.51
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.019796463820333305,
+    "tuning_grid_brier": [
+      0.019796463820333305,
+      0.019804071697149494
+    ],
+    "seed": 487155292,
+    "alert_threshold": 0.05125633850466668,
+    "calibration_intercept": -1.1888755406628575,
+    "calibration_slope": 0.6641168201371211,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 166.25
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.036929890513420105,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.020882403856479787,
+    "tuning_grid_brier": [
+      0.020882403856479787
+    ],
+    "seed": 1464153689,
+    "alert_threshold": 0.04438670377569205,
+    "calibration_intercept": -0.7575930243045876,
+    "calibration_slope": 0.8083097846412465,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.59
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.020023328965037217,
+    "tuning_grid_brier": [
+      0.02002441346830627,
+      0.020023328965037217
+    ],
+    "seed": 2353871702,
+    "alert_threshold": 0.05549672021986001,
+    "calibration_intercept": -0.5752058710205626,
+    "calibration_slope": 0.8269412416349136,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.61
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.01993590605238132,
+    "tuning_grid_brier": [
+      0.019950611022676354,
+      0.01993590605238132
+    ],
+    "seed": 3843420194,
+    "alert_threshold": 0.05907922724070578,
+    "calibration_intercept": -0.4500167722154011,
+    "calibration_slope": 0.8525847147838811,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.49
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.020088651178579515,
+    "tuning_grid_brier": [
+      0.02015810228206929,
+      0.020088651178579515
+    ],
+    "seed": 1491700275,
+    "alert_threshold": 0.05033385396304391,
+    "calibration_intercept": -0.6027157152365087,
+    "calibration_slope": 0.8011591415368863,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 250.76
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.019804300845818825,
+    "tuning_grid_brier": [
+      0.019804300845818825,
+      0.01982145597769397
+    ],
+    "seed": 3046228020,
+    "alert_threshold": 0.055237697277526664,
+    "calibration_intercept": -0.6768671724879167,
+    "calibration_slope": 0.7718309276561012,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 312.77
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.01946849658866844,
+    "tuning_grid_brier": [
+      0.01946849658866844,
+      0.01966784492595151
+    ],
+    "seed": 2466272203,
+    "alert_threshold": 0.05416991973989287,
+    "calibration_intercept": -0.4912523828557288,
+    "calibration_slope": 0.8267950112107355,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.56
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.0203612248566824,
+    "tuning_grid_brier": [
+      0.020382770376001995,
+      0.0203612248566824
+    ],
+    "seed": 2440644552,
+    "alert_threshold": 0.05032897905845699,
+    "calibration_intercept": -0.792575272519957,
+    "calibration_slope": 0.7432540623417189,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 266.29
+  },
+  {
+    "case": "q98_h1",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.02102633362906599,
+    "tuning_grid_brier": [
+      0.021032943886862793,
+      0.02102633362906599
+    ],
+    "seed": 1343886855,
+    "alert_threshold": 0.051995786673773234,
+    "calibration_intercept": -1.080251698896271,
+    "calibration_slope": 0.6907303739757011,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 168.62
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07782910019159317,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.0470877951371199,
+    "tuning_grid_brier": [
+      0.0470877951371199
+    ],
+    "seed": 163752208,
+    "alert_threshold": 0.06002925073992709,
+    "calibration_intercept": -0.5620854106686429,
+    "calibration_slope": 0.8405509286947088,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.59
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.045414862442864905,
+    "tuning_grid_brier": [
+      0.045415858353073976,
+      0.045414862442864905
+    ],
+    "seed": 1862729938,
+    "alert_threshold": 0.07713741445243455,
+    "calibration_intercept": -0.4738801434337992,
+    "calibration_slope": 0.8378787126862399,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.8
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04517793861333245,
+    "tuning_grid_brier": [
+      0.04518223650579139,
+      0.04517793861333245
+    ],
+    "seed": 2600600005,
+    "alert_threshold": 0.06766623479381922,
+    "calibration_intercept": -0.5197144058265153,
+    "calibration_slope": 0.817280614339923,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.07
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.045455195060155225,
+    "tuning_grid_brier": [
+      0.045455195060155225,
+      0.045528245894419894
+    ],
+    "seed": 4138508807,
+    "alert_threshold": 0.07171252379994802,
+    "calibration_intercept": -0.6556076016572687,
+    "calibration_slope": 0.7523317929792203,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 253.96
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0449623511986645,
+    "tuning_grid_brier": [
+      0.0449623511986645,
+      0.04498907829470593
+    ],
+    "seed": 3716713246,
+    "alert_threshold": 0.07373084464382897,
+    "calibration_intercept": -0.6265060178095517,
+    "calibration_slope": 0.7610147621837967,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 289.55
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.044264587531502524,
+    "tuning_grid_brier": [
+      0.044264587531502524,
+      0.044719697126389304
+    ],
+    "seed": 1905618998,
+    "alert_threshold": 0.078841959166784,
+    "calibration_intercept": -0.5202654262404918,
+    "calibration_slope": 0.7941313213285457,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.91
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.045926368967525937,
+    "tuning_grid_brier": [
+      0.045926368967525937,
+      0.04596450173216437
+    ],
+    "seed": 1484414102,
+    "alert_threshold": 0.07032940750071408,
+    "calibration_intercept": -0.6937204330028849,
+    "calibration_slope": 0.7369557878795505,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 284.6
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04732943922232538,
+    "tuning_grid_brier": [
+      0.04732943922232538,
+      0.047373083199494515
+    ],
+    "seed": 3897235322,
+    "alert_threshold": 0.07509465027517774,
+    "calibration_intercept": -0.8707874972094772,
+    "calibration_slope": 0.7026503552277324,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 166.38
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.08054133504629135,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04604700204824051,
+    "tuning_grid_brier": [
+      0.04604700204824051
+    ],
+    "seed": 163752208,
+    "alert_threshold": 0.05817479731766539,
+    "calibration_intercept": -0.44105443258546634,
+    "calibration_slope": 0.8773230010522891,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.57
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04477292056094078,
+    "tuning_grid_brier": [
+      0.04477395174124899,
+      0.04477292056094078
+    ],
+    "seed": 1862729938,
+    "alert_threshold": 0.0801492199547337,
+    "calibration_intercept": -0.4292463044390707,
+    "calibration_slope": 0.8498740349415845,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.17
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04466011939064673,
+    "tuning_grid_brier": [
+      0.04466011939064673,
+      0.04466538097470084
+    ],
+    "seed": 505476908,
+    "alert_threshold": 0.06960987393844947,
+    "calibration_intercept": -0.5118766621328493,
+    "calibration_slope": 0.8140932624696846,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.35
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04512719376153582,
+    "tuning_grid_brier": [
+      0.04512719376153582,
+      0.04522951906001826
+    ],
+    "seed": 4138508807,
+    "alert_threshold": 0.0753533915048557,
+    "calibration_intercept": -0.6861270798486542,
+    "calibration_slope": 0.7370042637173722,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 249.49
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04468354480475436,
+    "tuning_grid_brier": [
+      0.04468354480475436,
+      0.044812590680179946
+    ],
+    "seed": 3716713246,
+    "alert_threshold": 0.0808595658056262,
+    "calibration_intercept": -0.7005342852233001,
+    "calibration_slope": 0.7316511536691488,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 296.33
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04439702253750606,
+    "tuning_grid_brier": [
+      0.04439702253750606,
+      0.04509340520359794
+    ],
+    "seed": 1905618998,
+    "alert_threshold": 0.07972364229722798,
+    "calibration_intercept": -0.602321605741806,
+    "calibration_slope": 0.756945827300552,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.33
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0454811806241796,
+    "tuning_grid_brier": [
+      0.0454811806241796,
+      0.045542726353251135
+    ],
+    "seed": 1484414102,
+    "alert_threshold": 0.07078389123796792,
+    "calibration_intercept": -0.739745272601525,
+    "calibration_slope": 0.715752372710762,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 269.02
+  },
+  {
+    "case": "q95_h3",
+    "fold": 1,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.046319447161833165,
+    "tuning_grid_brier": [
+      0.046319447161833165,
+      0.046368806398863496
+    ],
+    "seed": 3897235322,
+    "alert_threshold": 0.090770292566918,
+    "calibration_intercept": -0.9021220727948649,
+    "calibration_slope": 0.681746074044975,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 163.71
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.0694776102900505,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04747018248261766,
+    "tuning_grid_brier": [
+      0.04747018248261766
+    ],
+    "seed": 1331871901,
+    "alert_threshold": 0.05420675560336102,
+    "calibration_intercept": -0.6136557890567138,
+    "calibration_slope": 0.8252051851834272,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.62
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.045974382777735266,
+    "tuning_grid_brier": [
+      0.045974382777735266,
+      0.04597916868811287
+    ],
+    "seed": 224732039,
+    "alert_threshold": 0.06793362085994227,
+    "calibration_intercept": -0.5231643402741296,
+    "calibration_slope": 0.8220602710192249,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.61
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04583719545103124,
+    "tuning_grid_brier": [
+      0.04583719545103124,
+      0.045838476969225356
+    ],
+    "seed": 602929916,
+    "alert_threshold": 0.07515826054931643,
+    "calibration_intercept": -0.5562992746145953,
+    "calibration_slope": 0.804872031822104,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.56
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04632723864244868,
+    "tuning_grid_brier": [
+      0.04632723864244868,
+      0.0463999412075007
+    ],
+    "seed": 1174518682,
+    "alert_threshold": 0.06162187857634546,
+    "calibration_intercept": -0.689534138378876,
+    "calibration_slope": 0.7447176312463398,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 248.53
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04582955263805107,
+    "tuning_grid_brier": [
+      0.04582955263805107,
+      0.04591170929967267
+    ],
+    "seed": 1239877227,
+    "alert_threshold": 0.06738526869728627,
+    "calibration_intercept": -0.6821111946862425,
+    "calibration_slope": 0.7452027772951002,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 298.1
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.045110786393194394,
+    "tuning_grid_brier": [
+      0.045110786393194394,
+      0.04572595060774231
+    ],
+    "seed": 1052247484,
+    "alert_threshold": 0.06990357087748965,
+    "calibration_intercept": -0.5805248782605048,
+    "calibration_slope": 0.7717512005999696,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.43
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04670895742295532,
+    "tuning_grid_brier": [
+      0.04670895742295532,
+      0.046750965950928154
+    ],
+    "seed": 3143126286,
+    "alert_threshold": 0.0682814959421634,
+    "calibration_intercept": -0.7436447150855164,
+    "calibration_slope": 0.7220720548504888,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 268.71
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04772746309764784,
+    "tuning_grid_brier": [
+      0.04772746309764784,
+      0.0477634276995714
+    ],
+    "seed": 2332528686,
+    "alert_threshold": 0.08356321299762202,
+    "calibration_intercept": -0.8624980244576491,
+    "calibration_slope": 0.7060067485663534,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 164.64
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.08125460892915726,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04567963515018653,
+    "tuning_grid_brier": [
+      0.04567963515018653
+    ],
+    "seed": 1331871901,
+    "alert_threshold": 0.05815174189665609,
+    "calibration_intercept": -0.5947883280076373,
+    "calibration_slope": 0.8201603381855757,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.51
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04391084347514184,
+    "tuning_grid_brier": [
+      0.04391382093391727,
+      0.04391084347514184
+    ],
+    "seed": 2428931138,
+    "alert_threshold": 0.07408194467888758,
+    "calibration_intercept": -0.5369163449321344,
+    "calibration_slope": 0.8053579533634463,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.86
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.043669230539050974,
+    "tuning_grid_brier": [
+      0.043669230539050974,
+      0.043675061520189
+    ],
+    "seed": 602929916,
+    "alert_threshold": 0.065139900282667,
+    "calibration_intercept": -0.580309014991632,
+    "calibration_slope": 0.7873900415942732,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.11
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04413612896385213,
+    "tuning_grid_brier": [
+      0.04413612896385213,
+      0.04416906709125612
+    ],
+    "seed": 1174518682,
+    "alert_threshold": 0.06621866921778413,
+    "calibration_intercept": -0.6982477028772397,
+    "calibration_slope": 0.7329108608256969,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 250.16
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04367102075852421,
+    "tuning_grid_brier": [
+      0.04367102075852421,
+      0.04371866222828299
+    ],
+    "seed": 1239877227,
+    "alert_threshold": 0.06977298635846843,
+    "calibration_intercept": -0.6904927985059977,
+    "calibration_slope": 0.7311412596100461,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 319.27
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04293914418674315,
+    "tuning_grid_brier": [
+      0.04293914418674315,
+      0.04331043259532808
+    ],
+    "seed": 1052247484,
+    "alert_threshold": 0.07704504350812517,
+    "calibration_intercept": -0.6020065007036204,
+    "calibration_slope": 0.754945221073501,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 15.08
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04461230375757508,
+    "tuning_grid_brier": [
+      0.04461230375757508,
+      0.04467290507528714
+    ],
+    "seed": 3143126286,
+    "alert_threshold": 0.06541623510805142,
+    "calibration_intercept": -0.7494492921235493,
+    "calibration_slope": 0.7112828454470982,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 307.55
+  },
+  {
+    "case": "q95_h3",
+    "fold": 2,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04570184540381416,
+    "tuning_grid_brier": [
+      0.04570184540381416,
+      0.045813298006737474
+    ],
+    "seed": 2332528686,
+    "alert_threshold": 0.08160957605526946,
+    "calibration_intercept": -0.8370897142979964,
+    "calibration_slope": 0.7110748797489653,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 180.94
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.08051660656929016,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.045993773310603864,
+    "tuning_grid_brier": [
+      0.045993773310603864
+    ],
+    "seed": 587448096,
+    "alert_threshold": 0.05176578805110279,
+    "calibration_intercept": -0.6177540829990448,
+    "calibration_slope": 0.8162877171914978,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.86
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04443950972886282,
+    "tuning_grid_brier": [
+      0.04444017686753681,
+      0.04443950972886282
+    ],
+    "seed": 2111617901,
+    "alert_threshold": 0.07946160088917971,
+    "calibration_intercept": -0.4863388747546407,
+    "calibration_slope": 0.8275507829946858,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 5.15
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04423534908859993,
+    "tuning_grid_brier": [
+      0.04423732575912014,
+      0.04423534908859993
+    ],
+    "seed": 2741738828,
+    "alert_threshold": 0.07134414845749126,
+    "calibration_intercept": -0.5386256257840778,
+    "calibration_slope": 0.8062564469573358,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 29.08
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04452529284088194,
+    "tuning_grid_brier": [
+      0.04452529284088194,
+      0.044638391741686136
+    ],
+    "seed": 3188646121,
+    "alert_threshold": 0.06023993840606113,
+    "calibration_intercept": -0.6479724133807898,
+    "calibration_slope": 0.7543815569390039,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 274.14
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04406668558985655,
+    "tuning_grid_brier": [
+      0.04406668558985655,
+      0.044166264558695545
+    ],
+    "seed": 4154480608,
+    "alert_threshold": 0.06689615825822878,
+    "calibration_intercept": -0.6433737969156803,
+    "calibration_slope": 0.7535336076597688,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 322.62
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.043517128053778165,
+    "tuning_grid_brier": [
+      0.043517128053778165,
+      0.04398565613350672
+    ],
+    "seed": 2591262415,
+    "alert_threshold": 0.0694226046536966,
+    "calibration_intercept": -0.580583214695268,
+    "calibration_slope": 0.7694054899529112,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 15.86
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0448870567709968,
+    "tuning_grid_brier": [
+      0.0448870567709968,
+      0.04499434983741707
+    ],
+    "seed": 3165897607,
+    "alert_threshold": 0.07849160848138421,
+    "calibration_intercept": -0.7210174309461089,
+    "calibration_slope": 0.7259856767149508,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 302.33
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0460066939213484,
+    "tuning_grid_brier": [
+      0.0460066939213484,
+      0.046109877833964905
+    ],
+    "seed": 1173014379,
+    "alert_threshold": 0.08114499515002924,
+    "calibration_intercept": -0.8304024792442571,
+    "calibration_slope": 0.7181020485004159,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 181.28
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.07170767337083817,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.047377665282198445,
+    "tuning_grid_brier": [
+      0.047377665282198445
+    ],
+    "seed": 587448096,
+    "alert_threshold": 0.056470672024407746,
+    "calibration_intercept": -0.5571633849331619,
+    "calibration_slope": 0.8512120521812577,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.61
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04569981074102244,
+    "tuning_grid_brier": [
+      0.04570022742793475,
+      0.04569981074102244
+    ],
+    "seed": 2111617901,
+    "alert_threshold": 0.06754892698381945,
+    "calibration_intercept": -0.49054378794939607,
+    "calibration_slope": 0.8345963979027158,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.42
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04524737750194458,
+    "tuning_grid_brier": [
+      0.045253644506715415,
+      0.04524737750194458
+    ],
+    "seed": 2741738828,
+    "alert_threshold": 0.07197450315867708,
+    "calibration_intercept": -0.5476501910085324,
+    "calibration_slope": 0.8098623208536316,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.51
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04570870140618609,
+    "tuning_grid_brier": [
+      0.04570870140618609,
+      0.0458179333442548
+    ],
+    "seed": 3188646121,
+    "alert_threshold": 0.07346096570084429,
+    "calibration_intercept": -0.6555374161604199,
+    "calibration_slope": 0.7565106341772935,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 258.49
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04543031044633337,
+    "tuning_grid_brier": [
+      0.04543031044633337,
+      0.045586796128913344
+    ],
+    "seed": 4154480608,
+    "alert_threshold": 0.06283571226395017,
+    "calibration_intercept": -0.6574751155466302,
+    "calibration_slope": 0.7509742309937791,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 322.87
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.044980554776134024,
+    "tuning_grid_brier": [
+      0.044980554776134024,
+      0.0457211021823911
+    ],
+    "seed": 2591262415,
+    "alert_threshold": 0.06999195815682104,
+    "calibration_intercept": -0.5559412744915907,
+    "calibration_slope": 0.7809687965624874,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 15.49
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04626576005823963,
+    "tuning_grid_brier": [
+      0.04626576005823963,
+      0.04638877699064215
+    ],
+    "seed": 3165897607,
+    "alert_threshold": 0.07401141505300207,
+    "calibration_intercept": -0.7242058609047013,
+    "calibration_slope": 0.7268322679415428,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 306.29
+  },
+  {
+    "case": "q95_h3",
+    "fold": 3,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04679738232014073,
+    "tuning_grid_brier": [
+      0.04679738232014073,
+      0.04688590188955715
+    ],
+    "seed": 1173014379,
+    "alert_threshold": 0.08847377407163137,
+    "calibration_intercept": -0.848705306120797,
+    "calibration_slope": 0.7185145809568433,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 186.6
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07768657058477402,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.046850582945633865,
+    "tuning_grid_brier": [
+      0.046850582945633865
+    ],
+    "seed": 1219597332,
+    "alert_threshold": 0.06266061369557387,
+    "calibration_intercept": -0.6015033212308405,
+    "calibration_slope": 0.8134310591765869,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.71
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.045088039506171754,
+    "tuning_grid_brier": [
+      0.04508865618531334,
+      0.045088039506171754
+    ],
+    "seed": 4198309856,
+    "alert_threshold": 0.08412055632033913,
+    "calibration_intercept": -0.5466244232504713,
+    "calibration_slope": 0.7938833668454864,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 5.03
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04509019805002202,
+    "tuning_grid_brier": [
+      0.04509019805002202,
+      0.045090586006250905
+    ],
+    "seed": 2714625267,
+    "alert_threshold": 0.07032527019605385,
+    "calibration_intercept": -0.5838790324033344,
+    "calibration_slope": 0.7752643018923092,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 29.75
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.045361530020440674,
+    "tuning_grid_brier": [
+      0.045361530020440674,
+      0.04550182213270117
+    ],
+    "seed": 3470006231,
+    "alert_threshold": 0.06285924050617868,
+    "calibration_intercept": -0.6925326305459657,
+    "calibration_slope": 0.7235821790733197,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 280.2
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04489261365413137,
+    "tuning_grid_brier": [
+      0.04489261365413137,
+      0.04503063625075239
+    ],
+    "seed": 2470532525,
+    "alert_threshold": 0.07733984816864263,
+    "calibration_intercept": -0.6978769954487019,
+    "calibration_slope": 0.7194587327159514,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 322.92
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04472381789229694,
+    "tuning_grid_brier": [
+      0.04472381789229694,
+      0.04498451757015588
+    ],
+    "seed": 3078409103,
+    "alert_threshold": 0.07613809922771607,
+    "calibration_intercept": -0.5942754980860838,
+    "calibration_slope": 0.7488897058882187,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 15.3
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.045746742693801405,
+    "tuning_grid_brier": [
+      0.045746742693801405,
+      0.04589076658449164
+    ],
+    "seed": 3448971317,
+    "alert_threshold": 0.07743200396917974,
+    "calibration_intercept": -0.7703273729227866,
+    "calibration_slope": 0.6931243262297379,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 282.11
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04667393420777556,
+    "tuning_grid_brier": [
+      0.04667393420777556,
+      0.04679972123820587
+    ],
+    "seed": 2050346861,
+    "alert_threshold": 0.08534535269805003,
+    "calibration_intercept": -0.9418947036576628,
+    "calibration_slope": 0.6562914742887673,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 167.88
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.07837209105491638,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.04638979033711708,
+    "tuning_grid_brier": [
+      0.04638979033711708
+    ],
+    "seed": 1219597332,
+    "alert_threshold": 0.06288475630784844,
+    "calibration_intercept": -0.6108726772835674,
+    "calibration_slope": 0.8241318225263412,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.55
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04479214653871168,
+    "tuning_grid_brier": [
+      0.04479341256413326,
+      0.04479214653871168
+    ],
+    "seed": 4198309856,
+    "alert_threshold": 0.07651931148249351,
+    "calibration_intercept": -0.5347230629917301,
+    "calibration_slope": 0.813820850840976,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.83
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04462333153084456,
+    "tuning_grid_brier": [
+      0.044623893257944094,
+      0.04462333153084456
+    ],
+    "seed": 2045140233,
+    "alert_threshold": 0.06770197189103991,
+    "calibration_intercept": -0.545633416878334,
+    "calibration_slope": 0.798735739062031,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 22.99
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04503578989218455,
+    "tuning_grid_brier": [
+      0.04503578989218455,
+      0.0451278641377255
+    ],
+    "seed": 3470006231,
+    "alert_threshold": 0.06979934134084767,
+    "calibration_intercept": -0.6808884703833269,
+    "calibration_slope": 0.7390249373201497,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 247.61
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.0444563280785664,
+    "tuning_grid_brier": [
+      0.0444563280785664,
+      0.04461825526668354
+    ],
+    "seed": 2470532525,
+    "alert_threshold": 0.08617234845011934,
+    "calibration_intercept": -0.6645831522105554,
+    "calibration_slope": 0.7409174814936461,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 291.87
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04390203467514872,
+    "tuning_grid_brier": [
+      0.04390203467514872,
+      0.04440884402500131
+    ],
+    "seed": 3078409103,
+    "alert_threshold": 0.07080508246192671,
+    "calibration_intercept": -0.5844473150286985,
+    "calibration_slope": 0.7631872682382658,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.52
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04552706515293574,
+    "tuning_grid_brier": [
+      0.04552706515293574,
+      0.04570526281068909
+    ],
+    "seed": 3448971317,
+    "alert_threshold": 0.07880448948173857,
+    "calibration_intercept": -0.7419865353294686,
+    "calibration_slope": 0.7139932832655812,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 289.3
+  },
+  {
+    "case": "q95_h3",
+    "fold": 4,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04676379865152586,
+    "tuning_grid_brier": [
+      0.04676379865152586,
+      0.046765331571380846
+    ],
+    "seed": 2050346861,
+    "alert_threshold": 0.08291124338477303,
+    "calibration_intercept": -0.8737868173482128,
+    "calibration_slope": 0.7037005176261986,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 171.51
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "climatology",
+    "alert_threshold": 0.07854758203029633,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.046879486271224666,
+    "tuning_grid_brier": [
+      0.046879486271224666
+    ],
+    "seed": 1048839852,
+    "alert_threshold": 0.07262641738226634,
+    "calibration_intercept": -0.5872021690355881,
+    "calibration_slope": 0.8236462023040267,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.7
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04507244440881254,
+    "tuning_grid_brier": [
+      0.045072480733706004,
+      0.04507244440881254
+    ],
+    "seed": 1386060187,
+    "alert_threshold": 0.08328363983859319,
+    "calibration_intercept": -0.4798715405695477,
+    "calibration_slope": 0.8248518566463027,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 3.62
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "gam",
+    "configuration": {
+      "C": 0.1
+    },
+    "tuning_brier": 0.04490293798286634,
+    "tuning_grid_brier": [
+      0.044907651973608693,
+      0.04490293798286634
+    ],
+    "seed": 2193526563,
+    "alert_threshold": 0.07671353711800954,
+    "calibration_intercept": -0.5222081139901958,
+    "calibration_slope": 0.8030895872376314,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.85
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04522982555283785,
+    "tuning_grid_brier": [
+      0.04522982555283785,
+      0.04526208657073125
+    ],
+    "seed": 3316769925,
+    "alert_threshold": 0.07996997778991094,
+    "calibration_intercept": -0.6405178754631975,
+    "calibration_slope": 0.749764016794566,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 248.47
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04483945699755286,
+    "tuning_grid_brier": [
+      0.04484740958475894,
+      0.04483945699755286
+    ],
+    "seed": 605510637,
+    "alert_threshold": 0.07654596075799672,
+    "calibration_intercept": -0.6616426361029325,
+    "calibration_slope": 0.7389640807867901,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 287.21
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04450276425772399,
+    "tuning_grid_brier": [
+      0.04450276425772399,
+      0.044937439498266646
+    ],
+    "seed": 3774516527,
+    "alert_threshold": 0.07968760872128808,
+    "calibration_intercept": -0.5703197278351751,
+    "calibration_slope": 0.7672760341133971,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.53
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04571134669568417,
+    "tuning_grid_brier": [
+      0.04571134669568417,
+      0.04571726955587542
+    ],
+    "seed": 111912613,
+    "alert_threshold": 0.07996419233118986,
+    "calibration_intercept": -0.7097566127504379,
+    "calibration_slope": 0.7196996919095117,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 270.49
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "seen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.04645958581913237,
+    "tuning_grid_brier": [
+      0.046479488268591364,
+      0.04645958581913237
+    ],
+    "seed": 3684047095,
+    "alert_threshold": 0.07906006505946972,
+    "calibration_intercept": -0.8585919390137083,
+    "calibration_slope": 0.694087621444502,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 164.69
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "climatology",
+    "alert_threshold": 0.07894355803728104,
+    "configuration": {},
+    "tuning_brier": null
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "persistence",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.0479319286518372,
+    "tuning_grid_brier": [
+      0.0479319286518372
+    ],
+    "seed": 1048839852,
+    "alert_threshold": 0.0651173934906536,
+    "calibration_intercept": -0.4819777571931472,
+    "calibration_slope": 0.8450003347209694,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 0.67
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "logistic",
+    "configuration": {
+      "C": 0.05
+    },
+    "tuning_brier": 0.04628436900861085,
+    "tuning_grid_brier": [
+      0.04628490075966264,
+      0.04628436900861085
+    ],
+    "seed": 1386060187,
+    "alert_threshold": 0.08627148147466694,
+    "calibration_intercept": -0.38265469284946824,
+    "calibration_slope": 0.8499379268479031,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 4.14
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "gam",
+    "configuration": {
+      "C": 1.0
+    },
+    "tuning_brier": 0.046254924152955644,
+    "tuning_grid_brier": [
+      0.046254924152955644,
+      0.04625821315946992
+    ],
+    "seed": 1266906661,
+    "alert_threshold": 0.07276816262177066,
+    "calibration_intercept": -0.44410117019833567,
+    "calibration_slope": 0.8253589951065572,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 21.59
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_additive",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04646319644407823,
+    "tuning_grid_brier": [
+      0.04646319644407823,
+      0.04649998035852498
+    ],
+    "seed": 3316769925,
+    "alert_threshold": 0.07442940389487125,
+    "calibration_intercept": -0.5807187626527968,
+    "calibration_slope": 0.7636954680103751,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 247.51
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "ebm_interactions",
+    "configuration": {
+      "max_bins": 128,
+      "min_samples_leaf": 40
+    },
+    "tuning_brier": 0.045961395497685215,
+    "tuning_grid_brier": [
+      0.04599335211512221,
+      0.045961395497685215
+    ],
+    "seed": 605510637,
+    "alert_threshold": 0.0653465314677537,
+    "calibration_intercept": -0.5909524144322655,
+    "calibration_slope": 0.7589126153089245,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 276.37
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "xgboost",
+    "configuration": {
+      "max_depth": 4,
+      "min_child_weight": 10
+    },
+    "tuning_brier": 0.04569546271137184,
+    "tuning_grid_brier": [
+      0.04569546271137184,
+      0.046345020000309864
+    ],
+    "seed": 3774516527,
+    "alert_threshold": 0.0732297710467331,
+    "calibration_intercept": -0.5555465970499676,
+    "calibration_slope": 0.7671050497152623,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 13.48
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "aware_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.046914182347810265,
+    "tuning_grid_brier": [
+      0.046914182347810265,
+      0.046916478799002605
+    ],
+    "seed": 111912613,
+    "alert_threshold": 0.070060773746209,
+    "calibration_intercept": -0.6302105762736889,
+    "calibration_slope": 0.7428844242158971,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 269.5
+  },
+  {
+    "case": "q95_h3",
+    "fold": 5,
+    "regime": "unseen",
+    "model": "meteorology_ebm",
+    "configuration": {
+      "max_bins": 64,
+      "min_samples_leaf": 15
+    },
+    "tuning_brier": 0.04784246792334707,
+    "tuning_grid_brier": [
+      0.04784246792334707,
+      0.047872859794105396
+    ],
+    "seed": 3679499356,
+    "alert_threshold": 0.07676113741796098,
+    "calibration_intercept": -0.7672681953397796,
+    "calibration_slope": 0.7129378316668235,
+    "fitting_rows": {
+      "train": 360000,
+      "tune": 120000,
+      "calibrate": 120000,
+      "alert": 120000
+    },
+    "seconds": 164.09
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "notebook": "notebooks/Abhishek_Salian_CAMELS_GB_HighFlow_Kaggle_v3.ipynb",
+  "published_analysis_implementation_id": "0c40464ec0e272de33b33142160913a579f4d7bc0bb7c05e4bd3b86bcd1fbd97",
+  "code_cell_sha256": [
+    "fed199618cdc2d71c93dfe948d1ee7edf6333e866bd6629c48aff55278f8d72e",
+    "86fe315718c449c2fd1b70f2fd90cb6db1c8f61e1b6462e1ca5b09df5baaf5e2",
+    "67c21db58d67b5dea868a52fdbe6d4e9955b29c1322f3a991c3f4e39f8061d68",
+    "c91f73f9b9389e5f04ad72ca1b213ecd160319d8c456ddd9acfb03bf44174e9c",
+    "d1baaccfe12a304cdd58781046d4e6dda3d1f60a6c4cc2d83937d4b4899183e4",
+    "0af5adc395e04dd33ddc97eddb804f7d452c2f6cd97e77b01fd77f17ad4e6147",
+    "ec7d0da7a66439b1a596d958029facdabbe500ce27964645219c2595c491c327",
+    "459e6ca73f449a62a2abffbc54750e2b82de39e7b0cdae3f38667b234519f5de",
+    "66422273dd22eed13da5479eac2f1a9933c0b9764a8b3e5a4b55d4a9fda9547a",
+    "aa7428708eda4e22206ebbb67422e1eec3e63690c0e38e3108d23407d2f2c076"
+  ],
+  "reference_artifact_sha256": {
+    "Abhishek_Salian_CAMELS_GB_HighFlow.zip": "bf1ad7df52896eaac3f143bf978176b7ed02a1a4ed5232dd615c4c5579470957",
+    "Abhishek_Salian_CAMELS_GB_HighFlow_Kaggle_v3.ipynb": "8ba99f0caee52c0bce5ba9cdcd0050890a301019799aa97ae31bc860e11c4cbe"
+  },
+  "python_version": "3.13.18",
+  "executed_notebook": "notebooks/executed/Abhishek_Salian_CAMELS_GB_HighFlow_Kaggle_v3.ipynb"
+}

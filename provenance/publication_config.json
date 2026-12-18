@@ -1,0 +1,79 @@
+{
+  "protocol_version": 2,
+  "implementation_sha256": "0c40464ec0e272de33b33142160913a579f4d7bc0bb7c05e4bd3b86bcd1fbd97",
+  "mode": "publication",
+  "seed": 20261214,
+  "reference": [
+    "1980-10-01",
+    "1995-09-30"
+  ],
+  "periods": {
+    "train": [
+      "1995-10-01",
+      "2005-09-30"
+    ],
+    "tune": [
+      "2005-10-01",
+      "2009-09-30"
+    ],
+    "calibrate": [
+      "2009-10-01",
+      "2012-09-30"
+    ],
+    "alert": [
+      "2012-10-01",
+      "2015-09-30"
+    ],
+    "test": [
+      "2015-10-01",
+      "2022-09-30"
+    ]
+  },
+  "cases": {
+    "q95_h1": [
+      0.95,
+      1
+    ],
+    "q98_h1": [
+      0.98,
+      1
+    ],
+    "q95_h3": [
+      0.95,
+      3
+    ]
+  },
+  "spatial_block": "NRFA hydrometric area",
+  "buffer_km": 25,
+  "flows_lag": 1,
+  "weather_lag": 2,
+  "folds": 5,
+  "fit_rows": 360000,
+  "development_rows": 120000,
+  "ebm_rounds": 2200,
+  "tree_rounds": 350,
+  "bootstrap": 999,
+  "grid_size": 2,
+  "outage_days": [
+    1,
+    3,
+    7
+  ],
+  "primary_outage_days": 3,
+  "minimum_reference_coverage": 0.8,
+  "minimum_test_observed_days": 900,
+  "acceptable_bss_loss": null,
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "interpret-core": "0.7.8",
+    "matplotlib": "3.10.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "pyarrow": "23.0.1",
+    "xgboost": "3.4.1"
+  },
+  "source": "https://doi.org/10.5285/9a46d428-958f-4ac1-86eb-94eee70c0955",
+  "attribution": "Contains data supplied by UK Centre for Ecology & Hydrology, British Geological Survey, Environment Agency, Natural Resources Wales and Scottish Environmental Protection Agency."
+}
